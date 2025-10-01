@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev --port 3000",
-    "start": "node .output/server/index.mjs",
+    "start": "wrangler dev --port 3000",
     "build": "vite build",
     "serve": "vite preview",
     "test": "vitest run"
@@ -22,7 +22,7 @@
     "vite-tsconfig-paths": "^5.1.4"
   },
   "devDependencies": {
-    "@tanstack/nitro-v2-vite-plugin": "^1.132.21",
+    "@cloudflare/vite-plugin": "^1.13.8",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/react": "^16.3.0",
     "@types/node": "^24.6.1",
@@ -33,6 +33,7 @@
     "typescript": "^5.9.3",
     "vite": "^7.1.7",
     "vitest": "^3.2.4",
-    "web-vitals": "^5.1.0"
+    "web-vitals": "^5.1.0",
+    "wrangler": "^4.40.3"
   }
 }
